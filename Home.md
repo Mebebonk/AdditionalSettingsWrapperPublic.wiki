@@ -23,6 +23,6 @@
 ![image](https://github.com/Mebebonk/AdditionalSettingsWrapperPublic/assets/40473939/3f079681-7981-4ca7-92d8-b9e169f6e6fc)
 * These settings only appears in non Shipping builds
 
-### C++ Setup
+## C++ Setup
 In your *.Build.cs add following ```PublicDependencyModuleNames.Add("JSONExtension");```\
 After this step you will need to generate project files
